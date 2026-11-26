@@ -1,0 +1,117 @@
+# Requests for testing your Job Tracker API with the REST Client extension.
+# Start your server (npm run dev in server/), then click "Send Request" above any request.
+# REST Client remembers cookies, so after you register or log in, the protected requests just work.
+
+@base = http://localhost:3000/api
+
+### Health check
+GET {{base}}/health
+
+### ---------- AUTH ----------
+
+### Register
+POST {{base}}/auth/register
+Content-Type: application/json
+
+{
+  "name": "Ana Rivera",
+  "email": "ana@example.com",
+  "password": "correct horse battery"
+}
+
+### Register with bad data (expect 400 with details)
+POST {{base}}/auth/register
+Content-Type: application/json
+
+{
+  "name": "",
+  "email": "not-an-email",
+  "password": "short"
+}
+
+### Log in
+POST {{base}}/auth/login
+Content-Type: application/json
+
+{
+  "email": "ana@example.com",
+  "password": "correct horse battery"
+}
+
+### Wrong password (expect 401)
+POST {{base}}/auth/login
+Content-Type: application/json
+
+{
+  "email": "ana@example.com",
+  "password": "wrong password"
+}
+
+### Who am I?
+GET {{base}}/auth/me
+
+### Log out
+POST {{base}}/auth/logout
+
+### ---------- APPLICATIONS (log in first!) ----------
+
+### Create an application
+# @name created
+POST {{base}}/applications
+Content-Type: application/json
+
+{
+  "company": "Acme Corp",
+  "position": "Junior Full-Stack Developer",
+  "status": "applied",
+  "location": "Chicago, IL",
+  "url": "https://jobs.acme.com/123",
+  "appliedAt": "2026-11-20"
+}
+
+### Create another one
+POST {{base}}/applications
+Content-Type: application/json
+
+{
+  "company": "Globex",
+  "position": "Frontend Engineer",
+  "status": "interview"
+}
+
+### Invalid application (expect 400)
+POST {{base}}/applications
+Content-Type: application/json
+
+{
+  "position": "Developer",
+  "status": "hired!!",
+  "url": "not a url"
+}
+
+### List all
+GET {{base}}/applications
+
+### Filter, search, sort
+GET {{base}}/applications?status=applied&search=acme&sort=company
+
+### Stats
+GET {{base}}/applications/stats
+
+### Get the one we created (uses the response from the "created" request above)
+GET {{base}}/applications/{{created.response.body.application._id}}
+
+### Update its status
+PATCH {{base}}/applications/{{created.response.body.application._id}}
+Content-Type: application/json
+
+{
+  "status": "interview",
+  "notes": "Phone screen on Monday!"
+}
+
+### Delete it
+DELETE {{base}}/applications/{{created.response.body.application._id}}
+
+### A made-up id (expect 404)
+GET {{base}}/applications/6660a1b2c3d4e5f6a7b8c9d0

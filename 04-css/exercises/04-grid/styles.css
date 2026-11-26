@@ -1,0 +1,55 @@
+/* These base styles are done for you. Scroll down to the TODOs. */
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; color: #1f2937; }
+.header { background: #111827; color: white; padding: 1rem 1.5rem; }
+.sidebar { background: #f3f4f6; padding: 1rem 1.5rem; }
+.sidebar ul { list-style: none; padding: 0; }
+.sidebar li { margin-bottom: 0.5rem; }
+.main { padding: 1rem 1.5rem; }
+.footer { background: #e5e7eb; padding: 1rem 1.5rem; text-align: center; }
+.photo {
+  background: linear-gradient(135deg, #f59e0b, #ef4444);
+  color: white;
+  font-weight: bold;
+  border-radius: 10px;
+  min-height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.photo:nth-child(3n) { background: linear-gradient(135deg, #10b981, #3b82f6); }
+.photo:nth-child(4n) { background: linear-gradient(135deg, #8b5cf6, #ec4899); }
+
+/* ---------- 1. PAGE LAYOUT ---------- */
+
+/* TODO 1a: Make .page a grid with:
+   - two columns: the sidebar is 220px, main takes the rest (1fr)
+   - three rows: header and footer are as tall as their content (auto), the middle row fills the rest (1fr)
+   - min-height: 100vh (so the footer sits at the bottom of the screen)
+   - grid-template-areas so that the header and footer span both columns:
+       'header  header'
+       'sidebar main'
+       'footer  footer'
+*/
+
+
+/* TODO 1b: Assign each part to its area with grid-area: .header, .sidebar, .main, .footer */
+
+
+/* ---------- 2. GALLERY ---------- */
+
+/* TODO 2: Make .gallery a grid where columns are AT LEAST 160px wide and share any extra space
+   equally. It should fit as many columns as possible automatically.
+   (Hint: grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)))
+   Add gap: 1rem. */
+
+
+/* ---------- 3. SPANNING ---------- */
+
+/* TODO 3a: .wide photos should span 2 columns. */
+
+
+/* TODO 3b: The .tall photo should span 2 rows. */
+
+
+/* TODO 3c (bonus): Add grid-auto-flow: dense to .gallery. What changes? Leave a comment explaining it. */

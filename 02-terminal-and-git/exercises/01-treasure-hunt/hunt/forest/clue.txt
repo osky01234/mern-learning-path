@@ -1,0 +1,6 @@
+CLUE #2: Nice work! 🌲
+
+The next clue is in the cave... but it's HIDDEN.
+Files whose names start with a dot (.) are hidden, and plain `ls` won't show them.
+
+Go into the cave, then try `ls -a` to see ALL files.

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <main class="app">
+      <h1>🌤️ Weather</h1>
+
+      <form id="search-form" class="search">
+        <label for="city-input" class="visually-hidden">City</label>
+        <input id="city-input" type="search" placeholder="Search for a city..." autocomplete="off" required />
+        <button type="submit">Search</button>
+      </form>
+
+      <p id="status" class="status" role="status"></p>
+
+      <ul id="results" class="results"></ul>
+
+      <section id="weather" class="weather hidden" aria-live="polite">
+        <!-- Fill this in from app.js, for example:
+        <p class="emoji">⛅</p>
+        <h2>Chicago</h2>
+        <p class="place">Illinois, United States</p>
+        <p class="temp">38°F</p>
+        <p class="description">Partly cloudy</p>
+        <p class="wind">Wind: 12 mph</p>
+        -->
+      </section>
+    </main>
+  </body>
+</html>

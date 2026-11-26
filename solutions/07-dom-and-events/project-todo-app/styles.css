@@ -1,0 +1,138 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, sans-serif;
+  background: linear-gradient(160deg, #eef2ff, #fdf2f8);
+  color: #1f2937;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 3rem 1rem;
+}
+
+.app {
+  width: min(560px, 100%);
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgb(0 0 0 / 0.08);
+  overflow: hidden;
+}
+
+h1 {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 200;
+  color: #6366f1;
+  margin: 1.5rem 0 1rem;
+  letter-spacing: 0.05em;
+}
+
+.new-todo {
+  display: flex;
+  gap: 0.5rem;
+  padding: 0 1rem 1rem;
+}
+
+.new-todo input {
+  flex: 1;
+  font: inherit;
+  font-size: 1.1rem;
+  padding: 0.75rem 1rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+.new-todo input:focus { outline: none; border-color: #6366f1; }
+
+button { font: inherit; cursor: pointer; }
+
+.new-todo button {
+  padding: 0 1.2rem;
+  border: none;
+  border-radius: 10px;
+  background: #6366f1;
+  color: white;
+}
+
+.todo-list { list-style: none; margin: 0; padding: 0; }
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.85rem 1rem;
+  border-top: 1px solid #f3f4f6;
+}
+
+.todo-item .toggle { width: 1.25rem; height: 1.25rem; accent-color: #6366f1; }
+.todo-item .text { flex: 1; word-break: break-word; }
+
+.todo-item.completed .text {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+.todo-item .delete {
+  border: none;
+  background: none;
+  color: #ef4444;
+  font-size: 1.1rem;
+  opacity: 0;
+  transition: opacity 150ms;
+}
+
+.todo-item:hover .delete,
+.todo-item .delete:focus-visible { opacity: 1; }
+
+.todo-item .edit {
+  flex: 1;
+  font: inherit;
+  padding: 0.25rem 0.5rem;
+}
+
+.empty-state {
+  text-align: center;
+  color: #9ca3af;
+  padding: 1.5rem;
+  margin: 0;
+}
+
+.hidden { display: none; }
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  border-top: 1px solid #f3f4f6;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.filters { display: flex; gap: 0.25rem; }
+
+.filter {
+  border: 1px solid transparent;
+  background: none;
+  border-radius: 6px;
+  padding: 0.2rem 0.5rem;
+  color: inherit;
+}
+
+.filter.selected { border-color: #c7d2fe; color: #4f46e5; }
+
+.clear-completed { border: none; background: none; color: inherit; }
+.clear-completed:hover { text-decoration: underline; }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}

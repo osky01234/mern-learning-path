@@ -1,0 +1,61 @@
+@base = http://localhost:3000
+
+### Health check
+GET {{base}}/health
+
+### List all books
+GET {{base}}/api/books
+
+### Filter + search + sort
+GET {{base}}/api/books?read=true&sort=-rating
+
+### Search by author
+GET {{base}}/api/books?search=tolkien
+
+### Stats
+GET {{base}}/api/books/stats
+
+### Get one book
+GET {{base}}/api/books/1
+
+### Create a book
+POST {{base}}/api/books
+Content-Type: application/json
+
+{
+  "title": "Project Hail Mary",
+  "author": "Andy Weir",
+  "year": 2021,
+  "genre": "Sci-Fi",
+  "read": false
+}
+
+### Create an invalid book (should list several errors)
+POST {{base}}/api/books
+Content-Type: application/json
+
+{
+  "year": 3000,
+  "rating": 11
+}
+
+### Mark a book as read and rate it
+PATCH {{base}}/api/books/2
+Content-Type: application/json
+
+{
+  "read": true,
+  "rating": 4
+}
+
+### Delete a book
+DELETE {{base}}/api/books/3
+
+### Unknown route (should be 404)
+GET {{base}}/api/movies
+
+### Invalid JSON (should be 400)
+POST {{base}}/api/books
+Content-Type: application/json
+
+{ "title": oops }

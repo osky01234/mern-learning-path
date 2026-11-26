@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todos</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="app">
+      <h1>todos</h1>
+
+      <form id="todo-form" class="new-todo">
+        <label for="todo-input" class="visually-hidden">New todo</label>
+        <input id="todo-input" type="text" placeholder="What needs to be done?" autocomplete="off" />
+        <button type="submit">Add</button>
+      </form>
+
+      <ul id="todo-list" class="todo-list"></ul>
+      <p id="empty-state" class="empty-state">Nothing to do. Enjoy your day! ☀️</p>
+
+      <footer class="footer">
+        <span id="todo-count">0 items left</span>
+        <div class="filters">
+          <button class="filter selected" data-filter="all">All</button>
+          <button class="filter" data-filter="active">Active</button>
+          <button class="filter" data-filter="completed">Completed</button>
+        </div>
+        <button id="clear-completed" class="clear-completed">Clear completed</button>
+      </footer>
+    </main>
+
+    <!--
+      Each todo item you render should look like this:
+
+      <li class="todo-item" data-id="3f2b8c1e-9a4d-4e7b-b1c2-5d6e7f8a9b0c">
+        <input type="checkbox" class="toggle" />
+        <span class="text">Learn the DOM</span>
+        <button class="delete" aria-label="Delete todo">✕</button>
+      </li>
+
+      Add the class "completed" to the <li> (and check the checkbox) when the todo is done.
+    -->
+  </body>
+</html>

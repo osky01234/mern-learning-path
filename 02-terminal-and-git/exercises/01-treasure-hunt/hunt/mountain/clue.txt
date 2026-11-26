@@ -1,0 +1,8 @@
+CLUE #4: What a view! ⛰️
+
+The treasure is on the beach, inside a chest.
+
+Challenge: get there with ONE `cd` command, using a relative path
+that goes up one folder, then down two.
+
+Use `pwd` afterwards to check where you ended up.

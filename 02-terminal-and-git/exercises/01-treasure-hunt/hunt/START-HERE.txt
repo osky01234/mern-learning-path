@@ -1,0 +1,7 @@
+Ahoy, coder! 🏴‍☠️
+
+A treasure is hidden somewhere in this folder.
+
+CLUE #1: The first clue is in a folder full of trees.
+Use `ls` to see the folders here, then `cd` into the right one,
+and use `cat` to read the clue file inside.

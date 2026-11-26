@@ -1,0 +1,28 @@
+### Echo some JSON
+POST http://localhost:3000/echo
+Content-Type: application/json
+
+{
+  "hello": "world",
+  "numbers": [1, 2, 3]
+}
+
+### Create a user
+POST http://localhost:3000/users
+Content-Type: application/json
+
+{
+  "name": "  Sam  ",
+  "email": "SAM@Example.com"
+}
+
+### Try an invalid user (no name)
+POST http://localhost:3000/users
+Content-Type: application/json
+
+{
+  "email": "nobody@example.com"
+}
+
+### List users
+GET http://localhost:3000/users

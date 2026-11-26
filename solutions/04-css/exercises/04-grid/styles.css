@@ -1,0 +1,55 @@
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; color: #1f2937; }
+.header { background: #111827; color: white; padding: 1rem 1.5rem; }
+.sidebar { background: #f3f4f6; padding: 1rem 1.5rem; }
+.sidebar ul { list-style: none; padding: 0; }
+.sidebar li { margin-bottom: 0.5rem; }
+.main { padding: 1rem 1.5rem; }
+.footer { background: #e5e7eb; padding: 1rem 1.5rem; text-align: center; }
+.photo {
+  background: linear-gradient(135deg, #f59e0b, #ef4444);
+  color: white;
+  font-weight: bold;
+  border-radius: 10px;
+  min-height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.photo:nth-child(3n) { background: linear-gradient(135deg, #10b981, #3b82f6); }
+.photo:nth-child(4n) { background: linear-gradient(135deg, #8b5cf6, #ec4899); }
+
+/* 1. PAGE LAYOUT */
+.page {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  grid-template-rows: auto 1fr auto;
+  grid-template-areas:
+    'header  header'
+    'sidebar main'
+    'footer  footer';
+  min-height: 100vh;
+}
+
+.header { grid-area: header; }
+.sidebar { grid-area: sidebar; }
+.main { grid-area: main; }
+.footer { grid-area: footer; }
+
+/* 2. GALLERY */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1rem;
+  grid-auto-flow: dense; /* 3c */
+}
+
+/* 3. SPANNING */
+.wide { grid-column: span 2; }
+.tall { grid-row: span 2; }
+
+/*
+  3c. grid-auto-flow: dense lets the grid go back and fill empty holes left by
+  big items with later, smaller items. The visual order can then differ from
+  the HTML order, so avoid it when the order matters (e.g. numbered steps).
+*/

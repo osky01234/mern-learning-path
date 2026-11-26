@@ -1,0 +1,19 @@
+{
+  "name": "mern-learning-path",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A zero-to-job-ready path for learning full-stack JavaScript with the MERN stack (MongoDB, Express, React, Node).",
+  "type": "module",
+  "engines": {
+    "node": ">=22.22.0"
+  },
+  "scripts": {
+    "check": "node scripts/check.js",
+    "progress": "node scripts/progress.js",
+    "verify-solutions": "node scripts/verify-solutions.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongoose": "^9.13.1"
+  }
+}

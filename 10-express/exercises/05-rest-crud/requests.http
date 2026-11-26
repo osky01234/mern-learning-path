@@ -1,0 +1,31 @@
+@base = http://localhost:3000/api/todos
+
+### List todos
+GET {{base}}
+
+### List only completed todos
+GET {{base}}?completed=true
+
+### Create a todo
+POST {{base}}
+Content-Type: application/json
+
+{ "title": "Learn Express" }
+
+### Get one todo
+GET {{base}}/1
+
+### Mark it complete
+PATCH {{base}}/1
+Content-Type: application/json
+
+{ "completed": true }
+
+### Rename it
+PATCH {{base}}/1
+Content-Type: application/json
+
+{ "title": "Master Express" }
+
+### Delete it
+DELETE {{base}}/1

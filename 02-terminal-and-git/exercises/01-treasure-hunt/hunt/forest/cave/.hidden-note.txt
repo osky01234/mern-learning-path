@@ -1,0 +1,6 @@
+CLUE #3: You found the hidden note! 🦇
+
+Now climb out of the cave AND the forest in ONE command.
+(Hint: `..` means "up one folder", and you can chain them with a slash.)
+
+Then go to the mountain and read its clue.

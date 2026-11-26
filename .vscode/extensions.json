@@ -1,0 +1,9 @@
+{
+  "recommendations": [
+    "esbenp.prettier-vscode",
+    "usernamehw.errorlens",
+    "ms-vscode.live-server",
+    "humao.rest-client",
+    "mongodb.mongodb-vscode"
+  ]
+}

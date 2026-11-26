@@ -1,0 +1,94 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+:root {
+  --bg: #f8fafc;
+  --text: #1f2937;
+  --card: #ffffff;
+  --border: #e2e8f0;
+  --accent: #6366f1;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+button, input, select, textarea { font: inherit; }
+
+button {
+  cursor: pointer;
+  padding: 0.4rem 0.9rem;
+  border-radius: 8px;
+  border: 1px solid #c7d2fe;
+  background: #eef2ff;
+  color: #1f2937;
+}
+
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+input[type='text'], input[type='email'], input[type='search'], input[type='number'], select, textarea {
+  padding: 0.45rem 0.7rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+a { color: var(--accent); }
+
+.layout {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  background: #1e1b4b;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.sidebar h1 { font-size: 1.15rem; }
+.sidebar h1 a { color: white; text-decoration: none; }
+
+.sidebar a {
+  color: #c7d2fe;
+  text-decoration: none;
+  padding: 0.45rem 0.7rem;
+  border-radius: 8px;
+}
+
+.sidebar a.active { background: #4338ca; color: white; }
+
+.stage { padding: 2rem; max-width: 820px; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.row { display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }
+
+.error { color: #dc2626; }
+.muted { color: #6b7280; }
+
+.subnav { display: flex; gap: 1rem; margin-bottom: 1rem; }
+.subnav a.active { font-weight: 700; text-decoration: none; }
+
+/* Exercise 04: theme styles */
+.theme-light { --card: #ffffff; --text: #1f2937; background: #f8fafc; }
+.theme-dark { --card: #1f2937; --text: #f9fafb; --border: #374151; background: #111827; color: #f9fafb; }
+.themed { padding: 1rem; border-radius: 12px; transition: background 200ms, color 200ms; }
+
+.done { text-decoration: line-through; color: #9ca3af; }

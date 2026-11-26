@@ -1,0 +1,89 @@
+/* 1 */
+body {
+  font-family: system-ui, sans-serif;
+  background-color: #fdf8f3;
+  color: #3b2f2f;
+  line-height: 1.6;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* 2 */
+h1 {
+  text-align: center;
+  text-transform: uppercase;
+  color: hsl(25 60% 30%);
+}
+
+/* 3 */
+h1,
+h2 {
+  letter-spacing: 0.05em;
+}
+
+/* 4 */
+.intro {
+  font-size: 1.25rem;
+  font-style: italic;
+}
+
+/* 5 */
+nav a {
+  color: hsl(25 60% 30%);
+  text-decoration: none;
+  font-weight: bold;
+  margin-right: 1rem;
+}
+
+/* 6 */
+nav a:hover {
+  text-decoration: underline;
+  color: hsl(25 80% 45%);
+}
+
+/* 7 */
+.menu {
+  list-style: none;
+  padding: 0;
+}
+
+.menu li {
+  padding: 0.5rem 1rem;
+}
+
+.menu li:nth-child(even) {
+  background-color: hsl(30 40% 92%);
+}
+
+.price {
+  font-weight: bold;
+  color: hsl(140 50% 30%);
+}
+
+/* 8 */
+.sold-out {
+  text-decoration: line-through;
+  color: #999;
+}
+
+/* 9 */
+.note.important {
+  color: red;
+}
+
+.note {
+  color: blue;
+}
+
+/*
+  Why red wins: ".note.important" has TWO classes, ".note" has ONE.
+  More specific selectors win no matter what order they're written in.
+  Order only decides the winner when specificity is equal.
+*/
+
+/* 10 */
+footer {
+  text-align: center;
+  font-size: 0.875rem;
+}

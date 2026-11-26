@@ -1,0 +1,21 @@
+# Dependencies (re-created by `npm install`, never commit them)
+node_modules/
+
+# Secrets: passwords, database URLs, API keys. NEVER commit these.
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist/
+build/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini

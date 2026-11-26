@@ -1,0 +1,78 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: #1f2937;
+  background: #f8fafc;
+}
+
+button, input, select, textarea { font: inherit; }
+
+button {
+  cursor: pointer;
+  padding: 0.4rem 0.9rem;
+  border-radius: 8px;
+  border: 1px solid #c7d2fe;
+  background: #eef2ff;
+}
+
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+input[type='text'], input[type='email'], input[type='password'], input[type='search'] {
+  padding: 0.45rem 0.7rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  background: #1e1b4b;
+  color: white;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.sidebar h1 { font-size: 1.2rem; }
+
+.sidebar button {
+  text-align: left;
+  background: transparent;
+  color: #c7d2fe;
+  border-color: transparent;
+}
+
+.sidebar button.active { background: #4338ca; color: white; }
+
+.stage { padding: 2rem; max-width: 760px; }
+.stage-title { margin-top: 0; color: #6366f1; }
+
+/* Shared styles you can use in your components */
+.card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.25rem;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.05);
+  margin-bottom: 1rem;
+}
+
+.badge {
+  display: inline-block;
+  background: #fee2e2;
+  color: #b91c1c;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+}
+
+.error { color: #dc2626; }
+.success { color: #15803d; }

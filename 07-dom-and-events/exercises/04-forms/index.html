@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up</title>
+    <style>
+      body { font-family: system-ui, sans-serif; max-width: 420px; margin: 2rem auto; padding: 0 1rem; }
+      .field { margin-bottom: 1rem; display: flex; flex-direction: column; gap: 0.25rem; }
+      input[type='text'], input[type='email'], input[type='password'] { font: inherit; padding: 0.5rem; border: 2px solid #ccc; border-radius: 6px; }
+      input.invalid { border-color: #dc2626; }
+      .error { color: #dc2626; min-height: 1.2em; }
+      button { font: inherit; padding: 0.6rem 1.2rem; background: #4f46e5; color: white; border: none; border-radius: 6px; cursor: pointer; }
+      .hidden { display: none; }
+      #success { background: #dcfce7; padding: 1rem; border-radius: 8px; font-size: 1.2rem; }
+    </style>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <h1>Create your account</h1>
+
+    <form id="signup-form" novalidate>
+      <div class="field">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" />
+        <small class="error" id="name-error"></small>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" />
+        <small class="error" id="email-error"></small>
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" />
+        <small class="error" id="password-error"></small>
+        <label><input id="show-password" type="checkbox" /> Show password</label>
+      </div>
+      <div class="field">
+        <label for="confirm">Confirm password</label>
+        <input id="confirm" name="confirm" type="password" />
+        <small class="error" id="confirm-error"></small>
+      </div>
+      <button type="submit">Sign up</button>
+    </form>
+
+    <p id="success" class="hidden"></p>
+  </body>
+</html>

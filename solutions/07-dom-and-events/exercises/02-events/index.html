@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Events</title>
+    <style>
+      body { font-family: system-ui, sans-serif; max-width: 600px; margin: 2rem auto; padding: 0 1rem; }
+      section { border: 1px solid #ddd; border-radius: 10px; padding: 1rem; margin-bottom: 1rem; }
+      #count { font-size: 2rem; font-weight: bold; }
+      #count.positive { color: green; }
+      button { font: inherit; padding: 0.3rem 0.8rem; cursor: pointer; }
+      #color-box { height: 80px; border-radius: 8px; background: #eee; margin-top: 0.5rem; }
+      #hover-box { padding: 2rem; background: #e0e7ff; text-align: center; border-radius: 8px; }
+    </style>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <h1>Events</h1>
+
+    <section>
+      <h2>Counter</h2>
+      <p id="count">0</p>
+      <button id="decrement">−</button>
+      <button id="increment">+</button>
+      <button id="reset">Reset</button>
+    </section>
+
+    <section>
+      <h2>Live preview</h2>
+      <label for="name-input">Your name</label>
+      <input id="name-input" type="text" />
+      <p id="greeting">Hello, stranger!</p>
+    </section>
+
+    <section>
+      <h2>Color picker</h2>
+      <div class="colors">
+        <button data-color="tomato">Tomato</button>
+        <button data-color="gold">Gold</button>
+        <button data-color="mediumseagreen">Green</button>
+        <button data-color="royalblue">Blue</button>
+      </div>
+      <div id="color-box"></div>
+    </section>
+
+    <section>
+      <h2>Key logger</h2>
+      <p id="key-output">Press any key...</p>
+    </section>
+
+    <section>
+      <h2>Hover box</h2>
+      <div id="hover-box">Hover over me</div>
+    </section>
+  </body>
+</html>

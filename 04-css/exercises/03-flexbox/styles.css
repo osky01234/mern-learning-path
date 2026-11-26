@@ -1,0 +1,49 @@
+/* These base styles are done for you. Scroll down to the TODOs. */
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; color: #1f2937; }
+a { color: inherit; text-decoration: none; }
+.navbar, .features, .footer { padding: 1rem 2rem; }
+.hero { background: linear-gradient(135deg, #6366f1, #8b5cf6); }
+.hero-box { background: white; padding: 2rem 3rem; border-radius: 16px; text-align: center; }
+.feature { background: #f3f4f6; padding: 1.5rem; border-radius: 12px; }
+.footer { background: #111827; color: #d1d5db; }
+
+/* ---------- 1. NAVBAR ---------- */
+
+/* TODO 1a: Make .navbar a flex container. Put the logo and the links on opposite sides
+   (justify-content) and center them vertically (align-items). */
+
+
+/* TODO 1b: .logo: font-weight bold, font-size 1.25rem. */
+
+
+/* TODO 1c: Make .nav-links a flex container too, so the links sit in a row.
+   Remove the bullets and default spacing (list-style: none; margin: 0; padding: 0;)
+   and use gap: 1.5rem between the links. */
+
+
+/* TODO 1d: .nav-cta should look like a button: background #6366f1, white text,
+   padding 0.5rem 1rem, border-radius 8px. */
+
+
+/* ---------- 2. HERO ---------- */
+
+/* TODO 2: Make .hero a flex container that centers .hero-box both horizontally AND vertically.
+   Give .hero a min-height of 60vh so there's room to see the centering. */
+
+
+/* ---------- 3. FEATURES ---------- */
+
+/* TODO 3a: Make .features a flex container with gap: 1.5rem, and allow wrapping (flex-wrap). */
+
+
+/* TODO 3b: Each .feature should grow to fill the space equally, starting from a base width
+   of 250px (hint: flex: 1 1 250px). Resize the window narrow and wide to watch them wrap. */
+
+
+/* ---------- 4. FOOTER ---------- */
+
+/* TODO 4a: Make .footer a flex container with its two children on opposite sides, vertically centered. */
+
+
+/* TODO 4b: Make .footer-right a flex container with gap: 1rem between the links. */

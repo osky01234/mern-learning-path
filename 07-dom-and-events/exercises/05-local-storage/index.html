@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Local Storage</title>
+    <style>
+      body { font-family: system-ui, sans-serif; max-width: 600px; margin: 2rem auto; padding: 0 1rem; transition: background 200ms, color 200ms; }
+      body.dark { background: #111827; color: #f9fafb; }
+      section { border: 1px solid #9ca3af55; border-radius: 10px; padding: 1rem; margin-bottom: 1rem; }
+      textarea { width: 100%; font: inherit; }
+      button { font: inherit; cursor: pointer; }
+      ul { list-style: none; padding: 0; }
+      li { padding: 0.3rem 0; }
+      .star { background: none; border: none; font-size: 1.3rem; color: goldenrod; }
+    </style>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <h1>Remember me 🧠</h1>
+
+    <section>
+      <h2>Theme</h2>
+      <button id="theme-toggle">Switch to dark mode</button>
+    </section>
+
+    <section>
+      <h2>Notes</h2>
+      <textarea id="notes" rows="5" placeholder="Type anything. It's saved automatically."></textarea>
+      <button id="clear-notes">Clear notes</button>
+    </section>
+
+    <section>
+      <h2>Visits</h2>
+      <p id="visits"></p>
+    </section>
+
+    <section>
+      <h2>Favorite languages</h2>
+      <ul id="languages">
+        <li><button class="star" data-language="JavaScript">☆</button> JavaScript</li>
+        <li><button class="star" data-language="Python">☆</button> Python</li>
+        <li><button class="star" data-language="Rust">☆</button> Rust</li>
+        <li><button class="star" data-language="Go">☆</button> Go</li>
+      </ul>
+    </section>
+  </body>
+</html>

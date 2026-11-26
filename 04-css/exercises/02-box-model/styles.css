@@ -1,0 +1,51 @@
+/* TODO 1: Add the border-box reset for every element (and ::before / ::after). */
+
+
+/* TODO 2: body: margin 0, font-family system-ui, sans-serif, background #f1f5f9, color #1e293b. */
+
+
+/* TODO 3: .container
+   - max-width: 800px
+   - center it horizontally (hint: margin with auto on the left and right)
+   - padding: 2rem 1rem
+*/
+
+
+/* TODO 4: .card
+   - background: white
+   - padding: 1.5rem
+   - border: 1px solid #e2e8f0
+   - border-radius: 12px
+   - margin-bottom: 1.5rem
+   - box-shadow: 0 2px 8px rgb(0 0 0 / 0.06)
+*/
+
+
+/* TODO 5: Remove the default top margin from the h2 inside each card (margin-top: 0). */
+
+
+/* TODO 6: .role: color #64748b, font-size 0.9rem, and margin-top: -0.5rem (pull it closer to the name). */
+
+
+/* TODO 7: .featured should stand out:
+   - a 6px solid border on the LEFT only, color #6366f1 (hint: border-left)
+   - a slightly different background: #eef2ff
+*/
+
+
+/* TODO 8: .button
+   - display: inline-block (so padding and margin work properly on a link)
+   - padding: 0.6rem 1.2rem
+   - background: #6366f1, color white, no underline
+   - border-radius: 8px
+   - margin-top: 0.5rem
+   - margin-right: 0.5rem
+*/
+
+
+/* TODO 9: .button-secondary: transparent background, colored text (#6366f1), and a 2px solid #6366f1 border.
+   Notice: the border makes it a bit bigger than the other button. Fix it by reducing its padding by 2px on each side.
+*/
+
+
+/* TODO 10: Answer the width question from the README here. */

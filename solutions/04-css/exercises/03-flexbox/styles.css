@@ -1,0 +1,66 @@
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; color: #1f2937; }
+a { color: inherit; text-decoration: none; }
+.navbar, .features, .footer { padding: 1rem 2rem; }
+.hero { background: linear-gradient(135deg, #6366f1, #8b5cf6); }
+.hero-box { background: white; padding: 2rem 3rem; border-radius: 16px; text-align: center; }
+.feature { background: #f3f4f6; padding: 1.5rem; border-radius: 12px; }
+.footer { background: #111827; color: #d1d5db; }
+
+/* 1. NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-cta {
+  background: #6366f1;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+}
+
+/* 2. HERO */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+}
+
+/* 3. FEATURES */
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.feature {
+  flex: 1 1 250px;
+}
+
+/* 4. FOOTER */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-right {
+  display: flex;
+  gap: 1rem;
+}

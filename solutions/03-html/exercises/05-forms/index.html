@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Join CodeCamp</title>
+  </head>
+  <body>
+    <h1>Join CodeCamp</h1>
+
+    <form>
+      <p>
+        <label for="full-name">Full name</label>
+        <input type="text" id="full-name" name="fullName" required />
+      </p>
+      <p>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+      </p>
+      <p>
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" minlength="8" required />
+      </p>
+      <p>
+        <label for="age">Age</label>
+        <input type="number" id="age" name="age" min="13" max="120" />
+      </p>
+      <p>
+        <label for="start-date">Start date</label>
+        <input type="date" id="start-date" name="startDate" />
+      </p>
+      <p>
+        <label for="track">Track</label>
+        <select id="track" name="track">
+          <option value="front-end">Front-end</option>
+          <option value="back-end">Back-end</option>
+          <option value="full-stack" selected>Full-stack</option>
+        </select>
+      </p>
+
+      <fieldset>
+        <legend>Experience level</legend>
+        <input type="radio" id="exp-none" name="experience" value="none" />
+        <label for="exp-none">None</label>
+        <input type="radio" id="exp-some" name="experience" value="some" />
+        <label for="exp-some">Some</label>
+        <input type="radio" id="exp-lots" name="experience" value="lots" />
+        <label for="exp-lots">Lots</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Interests</legend>
+        <input type="checkbox" id="int-react" name="interests" value="react" />
+        <label for="int-react">React</label>
+        <input type="checkbox" id="int-node" name="interests" value="node" />
+        <label for="int-node">Node</label>
+        <input type="checkbox" id="int-db" name="interests" value="databases" />
+        <label for="int-db">Databases</label>
+      </fieldset>
+
+      <p>
+        <label for="about">Tell us about yourself</label><br />
+        <textarea id="about" name="about" rows="5"></textarea>
+      </p>
+      <p>
+        <input type="checkbox" id="conduct" name="conduct" required />
+        <label for="conduct">I agree to the code of conduct</label>
+      </p>
+
+      <button type="submit">Create account</button>
+    </form>
+  </body>
+</html>
